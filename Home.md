@@ -1,5 +1,5 @@
 Welcome to the DE0_NANO wiki!
 
-# Some usefull links:
+## Some usefull links:
 
 [http://www.altera.com](http://www.altera.com)
